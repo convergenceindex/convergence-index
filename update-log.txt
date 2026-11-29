@@ -1,4 +1,4 @@
-Run 2026-11-28 00:05 UTC (schedule)
+Run 2026-11-29 13:28 UTC (schedule)
 
 == Markets ==
 Chamber control
@@ -104,8 +104,8 @@ Fewer than half of the markets updated — treating this run as failed; page lef
 
 == Polls ==
 Fetching polls from VoteHub
-  us-senator: 196 polls in the last 75 days
-  governor: 200 polls in the last 75 days
+  us-senator: 191 polls in the last 75 days
+  governor: 195 polls in the last 75 days
   us-representative: 92 polls in the last 75 days
   Cook ratings: not configured (COOK_EMAIL / COOK_PASSWORD secrets not set)
 Senate
@@ -113,23 +113,23 @@ Governors
 House
 
 Race                             old     new  basis
-Texas                          D+3.6   D+3.1  Our average of 15 polls, Oct 8–Nov 1: NYT/Siena D+7, Texas Southern Public D+2, Quantus R+1, CNN/SSRS D+6 …
+Texas                          D+3.1   D+3.1  Our average of 15 polls, Oct 8–Nov 1: NYT/Siena D+7, Texas Southern Public D+2, Quantus R+1, CNN/SSRS D+6 …
 Ohio (special)                 D+4.4   D+4.4  Our average of 2 polls, Nov 1: Survey 160 D+4, NYT/Siena D+5
-Iowa                           R+0.9   R+0.4  Our average of 2 polls, Oct 31–Nov 1: NYT/Siena D+1, GrayHouse R+2
+Iowa                           R+0.4   R+0.4  Our average of 2 polls, Oct 31–Nov 1: NYT/Siena D+1, GrayHouse R+2
 Alaska                         D+1.5   D+1.5  Our average of 4 polls, Sep 30–Oct 30: NYT/Siena D+2, Data for Progress D+2, Public Policy D+1, Quantus R+0.6
-Michigan                       D+6.9   D+7.2  Our average of 2 polls, Oct 29–Nov 1: YouGov D+4, NYT/Siena D+11
+Michigan                       D+7.2   D+5.5  Our average of 13 polls, Sep 30–Nov 1: YouGov D+4, NYT/Siena D+11, Michigan State Department D+7.4, CNN/SSRS D
 Maine                          D+6.4   D+6.4  Our average of 3 polls, Oct 31–Nov 1: University of New D+9, Survey 160 D+4, NYT/Siena D+6
-New Hampshire                 D+10.6  D+10.6  Our average of 2 polls, Oct 29–31: University of New D+12, National Public Affairs D+6
+New Hampshire                 D+10.6   D+9.2  Our average of 4 polls, Oct 19–31: University of New D+12, Saint Anselm D+7, UMass Lowell/YouGov D+7, National
 Nebraska                         R+2     R+2  Our average of 2 polls, Oct 18–23: Echelon R+1, National Public Affairs R+3
 Georgia (model)                    —   D+8.5  6 polls: InsiderAdvantage D+7, Echelon D+15, University of Georgia D+8, Quantus D+6.9 …
 Minnesota (model)                  —   D+2.4  2 polls: AtlasIntel D+2, InsiderAdvantage D+3
-North Carolina (model)             —  D+12.4  2 polls: AtlasIntel D+14.9, East Carolina D+9
+North Carolina (model)             —    D+12  9 polls: AtlasIntel D+14.9, East Carolina D+9, Quantus D+8.6, High Point D+14 …
 Georgia                        R+0.6   R+0.6  Our average of 6 polls, Oct 3–Nov 2: InsiderAdvantage tie, GBAO Strategies R+1, Echelon D+1, Quantus R+1.6 …
 Nevada                           D+4     D+4  Our average of 1 poll, Oct 25: Hart D+4
-Ohio                             D+6     D+6  Our average of 3 polls, Oct 29–Nov 1: YouGov D+6, Survey 160 D+6, NYT/Siena D+6
-Kansas                         R+0.4   D+0.6  Our average of 3 polls, Oct 29–Nov 1: YouGov R+1, Survey 160 D+2, NYT/Siena D+1
+Ohio                             D+6     D+6  Our average of 2 polls, Nov 1: Survey 160 D+6, NYT/Siena D+6
+Kansas                         D+0.6   D+1.6  Our average of 2 polls, Nov 1: Survey 160 D+2, NYT/Siena D+1
 Wisconsin                      D+3.4   D+3.4  Our average of 2 polls, Oct 1–23: Wick D+3, Z to A D+5
-Iowa                           D+6.8   D+7.4  Our average of 2 polls, Oct 29–Nov 1: YouGov D+7, NYT/Siena D+8
+Iowa                           D+7.4   D+6.7  Our average of 9 polls, Oct 5–Nov 1: YouGov D+7, NYT/Siena D+8, co/efficient D+5, Echelon D+4 …
 Alaska                         D+7.1   D+7.1  Our average of 3 polls, Oct 16–30: Alaska Survey D+6.8, NYT/Siena D+8, Data for Progress D+6
 AZ-01                          D+3.8   D+3.8  Our average of 2 polls, Oct 1–28: Keating D+4, FirstStrategic D+2.8
 AZ-06                            D+2       —  no recent polls — kept
@@ -141,7 +141,7 @@ MI-03                              —       —  no recent polls — kept
 MI-07                            D+8     D+8  Our average of 1 poll, Oct 14: Emerson D+8
 MI-10                            tie       —  no recent polls — kept
 NJ-07                              —       —  no recent polls — kept
-NY-17                            D+2     D+2  Our average of 1 poll, Sep 29: Emerson D+2
+NY-17                            D+2       —  no recent polls — kept
 OH-09                            tie       —  no recent polls — kept
 OH-13                              —       —  no recent polls — kept
 PA-07                            D+6     D+6  Our average of 1 poll, Oct 15: Muhlenberg Institute of D+6
